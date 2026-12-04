@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
-          repository: martinezmartinguillermo-cmyk/stage-pilot
+          repository: stagepilot-es/stage-pilot
           sparse-checkout: web
           path: src
       - run: rm -f src/web/README.md
